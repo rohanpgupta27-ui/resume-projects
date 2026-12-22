@@ -1,9 +1,10 @@
-# Corrections to the report
+# What changed in the revised report
 
-The headline figures (US$315 bn in FY26, up 6.1%, exports US$246 bn) match NASSCOM. These points in the PDF need correcting:
+The headline figures (US$315 bn in FY26, up 6.1%, exports US$246 bn) match NASSCOM. The August 2026 version had these errors, now corrected:
 
-1. **FY25 row, page 1:** exports US$224 bn and domestic US$58.2 bn add up to US$282 bn, not the US$297 bn shown. NASSCOM revised FY25 from US$282.6 bn to US$297 bn. Revised exports are US$233 bn.
-2. **FY25 growth, page 1:** US$254 bn to US$297 bn would be 17%, not 5.9%. FY24 is on the old basis.
-3. **US$300 bn milestone, page 2:** the report says it was crossed in FY25. On its own figures it was FY26.
-4. **Labour Code charge, page 2:** the text says about Rs 5,400 crore across six firms, but the profit adjustments for five firms add up to about Rs 6,500 crore.
-5. **Export markets, page 8:** Middle East and Rest of World shows US$42 bn as 4.4% of the total. At that share it would be about US$8 bn.
+1. **FY25 exports and domestic revenue:** now US$233 bn and US$64 bn, which add up to NASSCOM's revised FY25 total of US$297 bn. The first version used the older US$224 bn and US$58.2 bn.
+2. **US$300 bn milestone:** crossed in FY26, not FY25.
+3. **Labour Code charge:** the profit adjustments for the five firms add up to about Rs 6,500 crore. The first version said about Rs 5,400 crore.
+4. **Export markets:** shown as shares only. The US$42 bn figure for the Middle East did not match its 4.4% share, so it was removed.
+
+Executive quotes that were paraphrased were also removed.
